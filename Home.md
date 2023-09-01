@@ -1,1 +1,12 @@
-Welcome to the python-basic-course wiki!
+# Home
+
+## 定義
+
+### タスク番号とは
+
+- [curriculum.md]()を参照する。
+- part1の1(print)の場合は`1_001`とする。
+- part1の場合は`1`とする。
+
+### カリキュラムとは
+- 学習のロードマップを示す。
