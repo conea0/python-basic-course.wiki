@@ -22,4 +22,4 @@ git checkout -b feature/<タスク番号>
 4. テンプレートに沿って作業を進める。
 5. ファイル単位でコミットする。
 6. feature/<タスク番号>にプッシュする。
-7. feature/<タスク番号>からdevelopにプルリクエストを作成する。(作成方法は)
+7. feature/<タスク番号>からdevelopにプルリクエストを作成する。([レビューの依頼](https://github.com/conea0/python-basic-course/wiki/%E3%83%AC%E3%83%93%E3%83%A5%E3%83%BC%E3%81%AE%E4%BE%9D%E9%A0%BC))
