@@ -23,6 +23,7 @@
 - reviwer
 
 @teke4869と@syuya2036を追加する。
+これを追加するとmergeの後自動でissueがクローズされる(運営側が楽)
 
 - development
 
